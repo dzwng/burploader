@@ -16,6 +16,18 @@ Compiled with Java 25.
    java -jar burploader.jar -a 1
    ```
 
+5. (Optional)
+  
+   Ignore update
+   ```bash
+   java -jar burploader.jar -i 1
+   ```
+   
+   Show Keygen GUI
+   ```bash
+   java -jar burploader.jar -a 0
+   ```
+
 # Uninstalling
 
 1. Remove the Burp Suite configuration directories:
